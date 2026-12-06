@@ -7,8 +7,8 @@
   <meta name="description" content="Technical writing portfolio of Benjamin Webster, Computer Science and Computer Engineering student at the University of New Mexico.">
   <link rel="preconnect" href="https://fonts.bunny.net">
   <link rel="stylesheet" href="https://fonts.bunny.net/css?family=zilla-slab:500,600,700|montserrat:400,500,600,700&display=swap">
-  <link rel="stylesheet" href="assets/style.css?v=10">
-  <script src="assets/site.js?v=10" defer></script>
+  <link rel="stylesheet" href="assets/style.css?v=11">
+  <script src="assets/site.js?v=11" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
@@ -24,7 +24,6 @@
     <nav class="site-nav" aria-label="Site">
       <div class="wrap nav-row">
         <a href="index.html" aria-current="page">Home</a>
-        <a href="tracker.html">Satellite tracker</a>
         <div class="menu">
           <a href="outcomes-memo.html">Documents<svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
           <ul class="menu-list" aria-label="Portfolio documents">
@@ -63,11 +62,10 @@
         <figure class="orbit-shot">
           <a href="images/meteor-australia.jpg" target="_blank" rel="noopener">
             <img src="images/meteor-australia-hero.jpg" width="640" height="800"
-                 alt="Color satellite image of eastern Australia and Tasmania, with clouds over the Tasman Sea">
+                 alt="Color weather-satellite image of southeastern Australia and Tasmania, with clouds over the Tasman Sea">
             <span class="sr-only">(opens the full image)</span>
           </a>
-          <!-- If someone else received this image, add a credit to the caption, e.g. "Image: received by Jane Doe". -->
-          <figcaption>Eastern Australia, imaged by a Meteor-M2 weather satellite and sent down at 137&nbsp;MHz.</figcaption>
+          <figcaption>Captured from my own antenna</figcaption>
         </figure>
       </div>
     </section>
@@ -84,7 +82,7 @@
 
         <div class="about-text">
           <h2 id="about-title">About me</h2>
-          <p class="bio">I am a senior at the University of New Mexico completing dual bachelor’s degrees in Computer Science and Computer Engineering, and I am continuing into UNM’s 4+1 shared-credit M.S. in Computer Engineering. Since March 2026, I have worked as a research assistant at COSMIAC, where I build software-defined radio testbeds, embedded communication systems, and satellite mission simulations for sponsored space projects. Before that, I worked in UNM’s Department of Electrical and Computer Engineering designing real-time FPGA control for three-phase power inverters. My work spans C/C++, Python, FPGA development, high-performance computing, and machine learning, and I am comfortable moving between hardware and software. I am a National Science Foundation scholarship recipient, and more than two years as a STEM tutor taught me to explain complex technical ideas clearly to many different audiences.</p>
+          <p class="bio">I’m a senior at the University of New Mexico studying Computer Science and Computer Engineering, and I plan to continue into UNM’s 4+1 M.S. program in Computer Engineering. Since March 2026, I’ve been a research assistant at COSMIAC, where I help a team of students and engineers with software-defined radio testing, embedded systems, and satellite simulations. Before that, I assisted with real-time FPGA control for a three-phase power inverter in UNM’s Department of Electrical and Computer Engineering. Most of my work is in C/C++ and Python, and nearly every project still teaches me something new, especially where hardware and software meet. I’m grateful to have received a National Science Foundation scholarship, and more than two years of tutoring STEM students taught me as much about explaining ideas clearly as about the subjects themselves.</p>
 
           <div class="affiliations">
             <h3>Where I study and work</h3>
@@ -109,7 +107,7 @@
       <div class="wrap">
         <div class="section-head">
           <h2 id="cosmiac-title">At COSMIAC</h2>
-          <p>COSMIAC is the University of New Mexico School of Engineering’s aerospace research center. I work there with a team of students and engineers on software-defined radio, embedded systems, and satellite simulation, including orbital dynamics models in Ansys STK.</p>
+          <p>COSMIAC is the University of New Mexico School of Engineering’s aerospace research center. I’m part of a team of students and engineers there working on software-defined radio, embedded systems, and satellite simulation, including orbital dynamics models in Ansys STK.</p>
         </div>
         <div class="two-up">
           <figure>
@@ -135,6 +133,45 @@
                    muted loop playsinline controls preload="none" width="1008" height="824"
                    aria-label="Animation of a geostationary satellite's path traced over Earth in a fixed reference grid"></video>
             <figcaption>Ansys STK animation following the geostationary satellite ABS-2A/MongolSat-1 in an Earth-fixed view from April to June 2026, showing how its position moves over time.</figcaption>
+          </figure>
+        </div>
+
+        <div class="subsection">
+          <h3>Ground station and workspace</h3>
+          <p>I built a quadrifilar helix (QFH) antenna for 137&nbsp;MHz that receives images from the Meteor-M2 weather satellites. Its electronics live in a weatherproof box on the mast.</p>
+        </div>
+        <div class="four-up">
+          <figure>
+            <a href="images/antenna-build.jpg" target="_blank" rel="noopener">
+              <img src="images/antenna-build.jpg" width="1100" height="1467" loading="lazy"
+                   alt="Quadrifilar helix antenna made of copper wire wound on a white PVC frame, standing in an office">
+              <span class="sr-only">(opens full size)</span>
+            </a>
+            <figcaption>The antenna before it went up: copper wire on a PVC frame.</figcaption>
+          </figure>
+          <figure>
+            <a href="images/antenna-roof.jpg" target="_blank" rel="noopener">
+              <img src="images/antenna-roof.jpg" width="1100" height="1467" loading="lazy"
+                   alt="The finished antenna on a rooftop mast with a gray electronics box mounted below it">
+              <span class="sr-only">(opens full size)</span>
+            </a>
+            <figcaption>Installed on the roof, with its electronics box on the mast.</figcaption>
+          </figure>
+          <figure>
+            <a href="images/antenna-electronics.jpg" target="_blank" rel="noopener">
+              <img src="images/antenna-electronics.jpg" width="1100" height="1467" loading="lazy"
+                   alt="Open weatherproof enclosure holding a Raspberry Pi, a low-noise amplifier, a power supply, a voltage regulator board, and a cooling fan in the lid">
+              <span class="sr-only">(opens full size)</span>
+            </a>
+            <figcaption>Inside the box: a Raspberry Pi, low-noise amplifier, power supply, and cooling fan.</figcaption>
+          </figure>
+          <figure>
+            <a href="images/cosmiac-desk.jpg" target="_blank" rel="noopener">
+              <img src="images/cosmiac-desk.jpg" width="1100" height="1115" loading="lazy"
+                   alt="Benjamin's desk at COSMIAC with three monitors, a laptop, and a bench power supply by a window">
+              <span class="sr-only">(opens full size)</span>
+            </a>
+            <figcaption>My desk at COSMIAC.</figcaption>
           </figure>
         </div>
       </div>
